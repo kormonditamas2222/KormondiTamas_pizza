@@ -1,0 +1,30 @@
+﻿<Window x:Class="feladatsor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:feladatsor"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel>
+            <TextBlock Text="Válaszd ki a pizza vastagságát: " FontWeight="Bold" Margin="0, 0, 0, 10"/>
+            <ListBox x:Name="lb_teszta"/>
+            <TextBlock Text="Válaszd ki a pizza átmérőjét: " FontWeight="Bold" Margin="0, 0, 0, 10"/>
+            <ComboBox x:Name="cmb_meret"/>
+            <TextBlock Text="Válaszd ki a feltét(ek)et: " FontWeight="Bold" Margin="0, 0, 0, 10"/>
+            <CheckBox x:Name="cb_sajt" Content="Sajt"/>
+            <CheckBox x:Name="cb_kukorica" Content="Kukorica"/>
+            <CheckBox x:Name="cb_sonka" Content="Sonka"/>
+            <CheckBox x:Name="cb_szalami" Content="Szalámi"/>
+            <CheckBox x:Name="cb_gomba" Content="Gomba"/>
+            <CheckBox x:Name="cb_lilahagyma" Content="Lilahagyma"/>
+            <CheckBox x:Name="cb_tojas" Content="Tojás"/>
+            <TextBlock Text="Válaszd ki az átvétel módját: " FontWeight="Bold" Margin="0, 0, 0, 10"/>
+            <RadioButton x:Name="rb_hazhoz" Content="Házhozszállítás" GroupName="atvetel"/>
+            <RadioButton x:Name="rb_szemelyes" Content="Szeményles átvétel" GroupName="atvetel"/>
+            <Button x:Name="btn_rendeles" Content="Rendelés" Click="btn_rendeles_Click"/>
+            <TextBlock x:Name="txt_eredmeny" Text=""/>
+        </StackPanel>
+    </Grid>
+</Window>
